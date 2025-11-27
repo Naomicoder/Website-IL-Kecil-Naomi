@@ -1,0 +1,34 @@
+img.banner{
+    margin:0px;
+}
+body{
+    margin:0px;
+}
+ul.nav{
+    list-style-type: none;
+    list-style-position: outside;
+    margin:0px;
+    padding:0px;
+    background-color: coral;
+    border:1px solid black;
+    overflow: hidden;
+    width:100%;
+    position: fixed;
+}
+li{
+    float:left;
+}
+li a{
+    display:block;
+    padding: 18px 16px;
+    text-decoration: none;
+    color:indigo;
+    text-align: center
+}
+li a:hover{
+    background-color:navy;
+    color:chartreuse;
+}
+p.mulai{
+    margin-top:60px;
+}
